@@ -1,5 +1,5 @@
 <?php 
-date_default_timezone_set("Asia/Makassar");
+date_default_timezone_set("Asia/Manggarai");
 $judul_website = "Pariwisata Manggarai";
 $kontak_wa     = "082313451169";
 $kontak_email  = "liaalia86308@gmail.com";
